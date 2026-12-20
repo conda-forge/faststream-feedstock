@@ -2,7 +2,7 @@ github:
   branch_name: main
   tooling_branch_name: main
 bot:
-  inspection: hint-grayskull
+  inspection: hint
   automerge: true
 conda_build:
   error_overlinking: true
